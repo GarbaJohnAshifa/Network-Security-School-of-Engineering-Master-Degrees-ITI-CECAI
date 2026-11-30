@@ -57,7 +57,7 @@ def handle_client(conn, addr):
                             response = "ERR"
 
                     elif command.startswith("GET "):
-                        parts = command.split()
+                        parts = command.split(" ")
 
                         if len(parts) == 2:
                             key = parts[1]
