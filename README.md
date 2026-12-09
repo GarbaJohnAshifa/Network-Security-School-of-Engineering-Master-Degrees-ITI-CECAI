@@ -17,3 +17,9 @@ Initially, I extracted and joined the `x-Trace` fragments manually, then decided
 
 #### Lab 2:  Task 2 Note
 Assembled and concatenated the 6-hex-digit SNI labels in chronological order manually
+
+
+
+####Lab 4: Task 2
+`test.py`: tests candidate opcodes, counters, and 7-byte CRC-32 checksums across the captured exchanges to recover the XOR key
+`SMART_LOCK.py`: Uses the key recovered
