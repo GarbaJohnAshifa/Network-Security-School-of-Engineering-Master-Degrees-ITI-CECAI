@@ -20,6 +20,6 @@ Assembled and concatenated the 6-hex-digit SNI labels in chronological order man
 
 
 
-####Lab 4: Task 2
+#### Lab 4: Task 2
 `test.py`: tests candidate opcodes, counters, and 7-byte CRC-32 checksums across the captured exchanges to recover the XOR key
 `SMART_LOCK.py`: Uses the key recovered
