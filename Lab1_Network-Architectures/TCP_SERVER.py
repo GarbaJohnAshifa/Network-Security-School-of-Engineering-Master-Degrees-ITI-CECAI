@@ -1,6 +1,6 @@
 import socket
 
-HOST = "10.8.0.3"
+HOST = "10.8.0.46"
 PORT = 9001
 import threading
 
