@@ -8,7 +8,7 @@ notes = {}
 next_note_id = 1
 notes_lock = threading.Lock()
 
-HOST="10.8.0.2"
+HOST="10.8.0.46"
 PORT=8080
 
 class URLHandler (BaseHTTPRequestHandler ):
